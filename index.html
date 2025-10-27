@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeHair - Premium Hair Extensions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">LuxeHair</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Transform Your Look with Premium Hair Extensions</h1>
+            <p>Discover our collection of 100% human hair extensions, crafted for the modern woman who values quality and style.</p>
+            <button class="cta-btn" onclick="document.getElementById('products').scrollIntoView()">Shop Now</button>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=500&h=600&fit=crop" alt="Beautiful Hair" style="width:100%;height:600px;object-fit:cover;">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Why Choose LuxeHair?</h2>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <h3>Premium Quality</h3>
+                    <p>100% human hair, ethically sourced and professionally processed</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Natural Look</h3>
+                    <p>Seamlessly blends with your natural hair for a flawless finish</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💎</div>
+                    <h3>Long Lasting</h3>
+                    <p>Durable extensions that maintain their beauty with proper care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2>Our Hair Collection</h2>
+            <div class="products">
+                <div class="product" data-id="1" data-name="Silky Straight Extensions" data-price="89.99">
+                    <img src="https://images.pexels.com/photos/1036623/pexels-photo-1036623.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Straight Hair" style="width:100%;height:250px;object-fit:cover;">
+                    <div class="product-info">
+                        <h3>Silky Straight Extensions</h3>
+                        <p class="description">22-inch premium straight hair extensions. Perfect for adding length and volume.</p>
+                        <div class="specs">
+                            <span>Length: 22"</span>
+                            <span>Weight: 120g</span>
+                            <span>Pieces: 7</span>
+                        </div>
+                        <p class="price">$89.99</p>
+                        <button onclick="addToCart(1)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product" data-id="2" data-name="Bouncy Curls Bundle" data-price="94.99">
+                    <img src="https://images.pexels.com/photos/1319460/pexels-photo-1319460.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Curly Hair" style="width:100%;height:250px;object-fit:cover;">
+                    <div class="product-info">
+                        <h3>Bouncy Curls Bundle</h3>
+                        <p class="description">Natural curly texture that adds volume and bounce to your hairstyle.</p>
+                        <div class="specs">
+                            <span>Length: 20"</span>
+                            <span>Weight: 140g</span>
+                            <span>Pieces: 8</span>
+                        </div>
+                        <p class="price">$94.99</p>
+                        <button onclick="addToCart(2)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product" data-id="3" data-name="Beach Waves Set" data-price="79.99">
+                    <img src="https://images.pexels.com/photos/1065084/pexels-photo-1065084.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Wavy Hair" style="width:100%;height:250px;object-fit:cover;">
+                    <div class="product-info">
+                        <h3>Beach Waves Set</h3>
+                        <p class="description">Effortless beach waves that give you that perfect tousled look.</p>
+                        <div class="specs">
+                            <span>Length: 18"</span>
+                            <span>Weight: 100g</span>
+                            <span>Pieces: 6</span>
+                        </div>
+                        <p class="price">$79.99</p>
+                        <button onclick="addToCart(3)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product" data-id="4" data-name="Volume Boost Pack" data-price="69.99">
+                    <img src="https://images.pexels.com/photos/1181686/pexels-photo-1181686.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Volume Hair" style="width:100%;height:250px;object-fit:cover;">
+                    <div class="product-info">
+                        <h3>Volume Boost Pack</h3>
+                        <p class="description">Add instant volume and thickness to fine or thinning hair.</p>
+                        <div class="specs">
+                            <span>Length: 16"</span>
+                            <span>Weight: 80g</span>
+                            <span>Pieces: 5</span>
+                        </div>
+                        <p class="price">$69.99</p>
+                        <button onclick="addToCart(4)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product" data-id="5" data-name="Ombre Highlights" data-price="99.99">
+                    <img src="https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Ombre Hair" style="width:100%;height:250px;object-fit:cover;">
+                    <div class="product-info">
+                        <h3>Ombre Highlights</h3>
+                        <p class="description">Beautiful gradient color extensions for a trendy ombre effect.</p>
+                        <div class="specs">
+                            <span>Length: 24"</span>
+                            <span>Weight: 150g</span>
+                            <span>Pieces: 9</span>
+                        </div>
+                        <p class="price">$99.99</p>
+                        <button onclick="addToCart(5)">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product" data-id="6" data-name="Platinum Blonde Set" data-price="109.99">
+                    <img src="https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=300&h=300&fit=crop" alt="Blonde Hair" style="width:100%;height:250px;object-fit:cover;">
+                    <div class="product-info">
+                        <h3>Platinum Blonde Set</h3>
+                        <p class="description">Stunning platinum blonde extensions for a bold, glamorous look.</p>
+                        <div class="specs">
+                            <span>Length: 22"</span>
+                            <span>Weight: 130g</span>
+                            <span>Pieces: 7</span>
+                        </div>
+                        <p class="price">$109.99</p>
+                        <button onclick="addToCart(6)">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>Questions about our products? We're here to help!</p>
+            <div class="contact-info">
+                <div>📧 info@luxehair.com</div>
+                <div>📞 1-800-LUXE-HAIR</div>
+                <div>🚚 Free shipping on orders over $75</div>
+            </div>
+        </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: $<span id="total">0.00</span></strong>
+            </div>
+            <button id="checkout-btn" onclick="checkout()">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
